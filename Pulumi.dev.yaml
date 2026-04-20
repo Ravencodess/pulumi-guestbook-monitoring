@@ -1,0 +1,8 @@
+encryptionsalt: v1:ejoqlDttrC4=:v1:lX3/9ZTxVHMBEXy4:okjQTjOWSEuuDCojSM+6UBJ81l+quA==
+config:
+  pulumi-guestbook-monitoring:namespaceGuestbook: guestbook
+  pulumi-guestbook-monitoring:namespaceMonitoring: monitoring
+  pulumi-guestbook-monitoring:frontendServiceType: ClusterIP
+  pulumi-guestbook-monitoring:grafanaServiceType: ClusterIP
+  pulumi-guestbook-monitoring:grafanaAdminPassword:
+    secure: v1:phjUjvGbcnfea02K:q+pZi5aAiLjwUkhENGrQn36CVcTeQMGCkOrXIQ==

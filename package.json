@@ -1,0 +1,13 @@
+{
+  "name": "pulumi-guestbook-monitoring",
+  "main": "index.ts",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "@pulumi/kubernetes": "^4.18.0",
+    "@pulumi/pulumi": "^3.120.0"
+  }
+}
